@@ -23,7 +23,9 @@ A Visual Studio Code extension that uses **OpenAI** to automatically convert you
 
 Here’s how it works 👇
 
-![To Go AI Demo](https://raw.githubusercontent.com/<your-username>/js-to-go-ai/main/assets/ScreenRecording2025-11-08at17.04.34-ezgif.com-video-to-gif-converter.gif)
+![To Go AI Demo](https://raw.githubusercontent.com/Lustiyana/go-converter-using-AI-vscode-extension/refs/heads/main/assets/ScreenRecording2025-11-08at17.11.44-ezgif.com-video-to-gif-converter.gif)
+
+![To Go AI Demo](https://raw.githubusercontent.com/Lustiyana/go-converter-using-AI-vscode-extension/refs/heads/main/assets/ScreenRecording2025-11-08at17.04.34-ezgif.com-video-to-gif-converter.gif)
 
 > 🎥 You can replace the above link once you upload your own GIF to the `assets/` folder  
 > Example tools to record: **Licecap**, **Kap**, or **OBS Studio**
